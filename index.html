@@ -50,6 +50,7 @@ input[type=number]:focus,select:focus{border-color:var(--accent)}
 .status.ok{color:var(--ok)}
 .hint{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
 .hint b{color:var(--ink)}
+.hint[hidden]{display:none}
 .link{display:block;margin-top:14px;font-size:13px;color:var(--accent);font-weight:600;text-decoration:none}
 .link:hover{text-decoration:underline}
 .tabs{display:flex;gap:4px;background:var(--soft);padding:4px;border-radius:12px;margin-bottom:20px;border:1px solid var(--line)}
@@ -94,7 +95,7 @@ footer{margin-top:24px;font-size:12.5px;color:var(--muted);max-width:70ch}
 :root[data-theme="dark"]{--bg:#101827;--surface:#182539;--ink:#f0f5ff;--muted:#adbbd0;--line:#33435c;--soft:#202f46;--accent:#91b3ff;--accent-soft:#263c61;--ok:#6ee7b7}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101827;--surface:#182539;--ink:#f0f5ff;--muted:#adbbd0;--line:#33435c;--soft:#202f46;--accent:#91b3ff;--accent-soft:#263c61;--ok:#6ee7b7}}
 body{background:radial-gradient(ellipse at 10% 0%,#5b85dc20,transparent 50%),var(--bg);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
-.wrap{max-width:1280px;padding:34px 24px 48px} header{margin-bottom:28px}.brand{display:flex;align-items:center;gap:15px}.brandmark{background:linear-gradient(135deg,#225bd7,#6245cb);color:white;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:32px;box-shadow:0 8px 20px #254ab42b}.eyebrow{font-size:10px;letter-spacing:1.6px;font-weight:800;color:var(--muted)}h1{font-size:30px;letter-spacing:-1.2px;line-height:1.15}.layout{grid-template-columns:minmax(430px,1fr) minmax(0,1.23fr);gap:22px}.panel{box-shadow:0 12px 36px #172c5010;padding:26px}.hero{background:radial-gradient(ellipse at 95% 0%,#375caf75,transparent 55%),linear-gradient(145deg,#172c52,#101c36 75%);color:#f4f8ff;--ink:#f4f8ff;--muted:#b5c5e1;--line:#ffffff23;--soft:#ffffff0d;--accent:#81b0ff;--accent-ink:#102244;--ok:#73e6c0;border:1px solid #324b75;overflow:hidden;box-shadow:0 16px 40px #132c5b30}.herohead{display:flex;justify-content:space-between;align-items:center;gap:8px}.herohead .eyebrow{color:#c6d6ef}.live{font-size:9px;letter-spacing:1px;color:#76e4c2;font-weight:700;white-space:nowrap}.lvl{margin:22px 0 16px;text-align:left}.lvl .name{font-size:27px;letter-spacing:-.8px}.rings{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ringcard{text-align:center;border:1px solid #ffffff18;background:#ffffff07;border-radius:18px;padding:12px 6px 14px;min-width:0}.ringbox{width:100%;max-width:182px;height:auto;aspect-ratio:1;margin:0 auto 6px}.ringbox circle{stroke-width:8}.track{stroke:#ffffff19}.arc{stroke:#54e0ba;filter:drop-shadow(0 0 3px #54e0ba55)}.arc.overall{stroke:#9fa8ff;filter:drop-shadow(0 0 3px #9fa8ff55)}.ringtxt b{font-size:clamp(21px,2.5vw,32px);color:#fff}.ringtxt strong{font-size:clamp(9px,1vw,12px);font-weight:700;margin-top:6px;max-width:85%;overflow-wrap:anywhere}.ringtxt span{font-size:10px;color:#b5c5e1}.ringlabel{font-size:13px;font-weight:800}.ringdesc{font-size:10px;color:#b5c5e1;margin-top:3px}.reputation{display:flex;justify-content:space-between;align-items:center;margin:18px 0;padding:15px 16px;border:1px solid #ffffff20;background:#ffffff09;border-radius:14px}.reputation span{display:block;font-size:9px;color:#b5c5e1;letter-spacing:1px;font-weight:700}.reputation b{display:block;font-size:30px;line-height:1.2;overflow-wrap:anywhere}.reputation .mini{text-align:right}.reputation .mini b{font-size:20px}.hero input{background:#ffffff0e;color:#fff;border-color:#ffffff35}.hero button:not(.primary){background:#ffffff0c;color:white;border-color:#ffffff35}.hero .primary{background:#62dfba;color:#102d2a;border-color:#62dfba}.hero .link{color:#9fc3ff}.hero .hint{gap:10px;flex-wrap:wrap}.tabs{padding:5px;border-radius:14px}.tabs button{padding:12px 8px}.tabs button[aria-selected=true]{background:var(--accent);color:var(--accent-ink);box-shadow:0 4px 10px #2459cf20}.sec h2{font-size:23px;letter-spacing:-.6px}.stat{border-radius:16px;padding:16px 12px;border-top:3px solid #5684e5}.stat:nth-child(2){border-top-color:#13a88b}.stat:nth-child(3){border-top-color:#9869d9}.gap b{color:var(--accent);font-size:42px}.targetmeter{margin-top:18px}.targetmeter>div:first-child{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}.targetmeter b{color:var(--accent)}.metertrack{height:9px;border-radius:20px;background:var(--line);overflow:hidden;margin-top:8px}.metertrack i{display:block;height:100%;background:linear-gradient(90deg,#3971e5,#24bba4);border-radius:20px;transition:width .3s}.roadmeter{grid-column:2/4;display:flex;align-items:center;gap:8px;height:8px;margin:6px 0 4px;background:var(--soft);border-radius:10px;position:relative}.roadmeter i{height:100%;border-radius:10px;display:block;max-width:calc(100% - 45px)}.roadmeter span{position:absolute;right:0;font-size:10px;background:var(--surface);padding-left:4px;color:var(--muted)}.road li{padding:14px 8px}.road li.cur{border:1px solid var(--accent)}.road li.nxt .pill{border-color:var(--accent)}footer{line-height:1.7}button{transition:background .18s,transform .18s,border-color .18s}button:active{transform:translateY(1px)}
+.wrap{max-width:1280px;padding:34px 24px 48px} header{margin-bottom:28px}.brand{display:flex;align-items:center;gap:15px}.brandmark{background:linear-gradient(135deg,#225bd7,#6245cb);color:white;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:32px;box-shadow:0 8px 20px #254ab42b}.eyebrow{font-size:10px;letter-spacing:1.6px;font-weight:800;color:var(--muted)}h1{font-size:30px;letter-spacing:-1.2px;line-height:1.15}.layout{grid-template-columns:minmax(430px,1fr) minmax(0,1.23fr);gap:22px}.panel{box-shadow:0 12px 36px #172c5010;padding:26px}.hero{background:radial-gradient(ellipse at 95% 0%,#375caf75,transparent 55%),linear-gradient(145deg,#172c52,#101c36 75%);color:#f4f8ff;--ink:#f4f8ff;--muted:#b5c5e1;--line:#ffffff23;--soft:#ffffff0d;--accent:#81b0ff;--accent-ink:#102244;--ok:#73e6c0;border:1px solid #324b75;overflow:hidden;box-shadow:0 16px 40px #132c5b30}.herohead{display:flex;justify-content:space-between;align-items:center;gap:8px}.herohead .eyebrow{color:#c6d6ef}.live{font-size:9px;letter-spacing:1px;color:#76e4c2;font-weight:700;white-space:nowrap}.lvl{margin:22px 0 16px;text-align:left}.lvl .name{font-size:27px;letter-spacing:-.8px}.rings{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ringcard{text-align:center;border:1px solid #ffffff18;background:#ffffff07;border-radius:18px;padding:12px 6px 14px;min-width:0}.ringbox{width:100%;max-width:182px;height:auto;aspect-ratio:1;margin:0 auto 6px}.ringbox circle{stroke-width:8}.track{stroke:#ffffff19}.arc{stroke:#54e0ba;filter:drop-shadow(0 0 3px #54e0ba55)}.arc.overall{stroke:#9fa8ff;filter:drop-shadow(0 0 3px #9fa8ff55)}.ringtxt b{font-size:clamp(21px,2.5vw,32px);color:#fff}.ringtxt strong{font-size:clamp(9px,1vw,12px);font-weight:700;margin-top:6px;max-width:85%;overflow-wrap:anywhere}.ringtxt span{font-size:10px;color:#b5c5e1}.ringlabel{font-size:13px;font-weight:800}.ringdesc{font-size:10px;color:#b5c5e1;margin-top:3px}.reputation{display:flex;justify-content:space-between;align-items:center;margin:18px 0;padding:15px 16px;border:1px solid #ffffff20;background:#ffffff09;border-radius:14px}.reputation span{display:block;font-size:9px;color:#b5c5e1;letter-spacing:1px;font-weight:700}.reputation b{display:block;font-size:30px;line-height:1.2;overflow-wrap:anywhere}.reputation .mini{text-align:right}.reputation .mini b{font-size:20px}.hero input{background:#ffffff0e;color:#fff;border-color:#ffffff35}.hero button:not(.primary){background:#ffffff0c;color:white;border-color:#ffffff35}.hero .primary{background:#62dfba;color:#102d2a;border-color:#62dfba}.hero .link{color:#9fc3ff}.hero .hint{gap:10px;flex-wrap:wrap}.tabs{padding:5px;border-radius:14px}.tabs button{padding:12px 8px}.tabs button[aria-selected=true]{background:var(--accent);color:var(--accent-ink);box-shadow:0 4px 10px #2459cf20}.sec h2{font-size:23px;letter-spacing:-.6px}.stat{border-radius:16px;padding:16px 12px;border-top:3px solid #5684e5}.stat:nth-child(2){border-top-color:#13a88b}.stat:nth-child(3){border-top-color:#9869d9}.gap b{color:var(--accent);font-size:42px}.targetmeter{margin-top:18px}.targetmeter>div:first-child{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}.targetmeter b{color:var(--accent)}.metertrack{height:9px;border-radius:20px;background:var(--line);overflow:hidden;margin-top:8px}.metertrack i{display:block;height:100%;background:linear-gradient(90deg,#3971e5,#24bba4);border-radius:20px;transition:width .3s}.roadmeter{grid-column:2/4;display:grid;grid-template-columns:minmax(0,1fr) 48px;align-items:center;gap:8px;margin:6px 0 4px}.roadtrack{height:8px;background:var(--soft);border-radius:10px;overflow:hidden}.roadtrack i{height:100%;border-radius:10px;display:block}.roadmeter span:last-child{text-align:right;font-size:10px;color:var(--muted)}.road li{padding:14px 8px}.road li.cur{border:1px solid var(--accent)}.road li.nxt .pill{border-color:var(--accent)}footer{line-height:1.7}button{transition:background .18s,transform .18s,border-color .18s}button:active{transform:translateY(1px)}
 @media(max-width:950px){.layout{grid-template-columns:1fr}.hero{position:static}.rings{max-width:540px;margin:auto}.ringbox{max-width:200px}.ringtxt b{font-size:32px}.ringtxt strong{font-size:12px}}
 @media(max-width:560px){.wrap{padding:18px 12px 32px}.panel{padding:16px}h1{font-size:23px}.brandmark{width:42px;height:42px;border-radius:12px;font-size:24px}.brand{gap:9px}.sub{font-size:11px}.eyebrow{font-size:9px}.herohead .live{font-size:8px}.ringtxt b{font-size:24px}.ringtxt strong{font-size:10px}.ringdesc{font-size:9px}.ringlabel{font-size:12px}.tabs button{font-size:12px}.reputation b{font-size:24px}.reputation .mini b{font-size:17px}.save button{padding:10px 7px;font-size:12px}}
 </style>
@@ -111,15 +112,15 @@ body{background:radial-gradient(ellipse at 10% 0%,#5b85dc20,transparent 50%),var
     <div class="herohead"><span class="eyebrow">YOUR CHAMPION JOURNEY</span><span class="live">● LIVE CALCULATOR</span></div>
     <div class="lvl"><div class="name"><i class="sw" id="sw"></i><span id="cur">-</span></div><p id="journey"></p></div>
     <div class="rings">
-      <div class="ringcard"><div class="ringbox"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="track" cx="60" cy="60" r="52"/><circle class="arc" id="arc" cx="60" cy="60" r="52" stroke-dasharray="326.7" stroke-dashoffset="326.7"/></svg><div class="ringtxt"><b id="pct">0%</b><strong id="phasePoints">0 / 100</strong><span>phase points</span></div></div><div class="ringlabel">Next level</div><div class="ringdesc">Progress within current phase</div></div>
-      <div class="ringcard"><div class="ringbox"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="track" cx="60" cy="60" r="52"/><circle class="arc overall" id="overallArc" cx="60" cy="60" r="52" stroke-dasharray="326.7" stroke-dashoffset="326.7"/></svg><div class="ringtxt"><b id="overallPct">0%</b><strong id="overallPoints">0 / 300,000</strong><span>total points</span></div></div><div class="ringlabel">Tanzanite journey</div><div class="ringdesc">Progress toward highest level</div></div>
+      <div class="ringcard"><div class="ringbox"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="track" cx="60" cy="60" r="52"/><circle class="arc" id="arc" cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" visibility="hidden"/></svg><div class="ringtxt"><b id="pct">0%</b><strong id="nextPoints">0 / 100</strong><span>total points</span></div></div><div class="ringlabel" id="nextRingLabel">Next level</div><div class="ringdesc">Toward the next threshold</div></div>
+      <div class="ringcard"><div class="ringbox"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="track" cx="60" cy="60" r="52"/><circle class="arc overall" id="overallArc" cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" visibility="hidden"/></svg><div class="ringtxt"><b id="overallPct">0%</b><strong id="overallPoints">0 / 300,000</strong><span>total points</span></div></div><div class="ringlabel">Tanzanite journey</div><div class="ringdesc">Progress toward highest level</div></div>
     </div>
     <div class="reputation"><div><span>TOTAL REPUTATION</span><b id="heroPoints">0</b></div><div class="mini"><span>LEVELS UNLOCKED</span><b id="levelCount">0 / 16</b></div></div>
     <label class="f" for="points">Your total points</label>
     <input id="points" type="number" inputmode="numeric" min="0" max="999999999" step="1" value="0">
     <div class="save"><button id="save" class="primary" type="button">Save progress</button><button id="copy" type="button">Copy summary</button></div>
     <p class="status" id="saved" role="status" aria-live="polite">Enter your points, then save.</p>
-    <div class="hint"><span>Next level <b id="next">-</b></span><span><b id="rem">0</b> to go</span></div>
+    <div class="hint" id="nextHint"><span>Next level <b id="next">-</b></span><span><b id="rem">0</b> to go</span></div>
     <a class="link" href="https://community.oracle.com/customerconnect/" target="_blank" rel="noopener">Open Customer Connect</a>
   </aside>
 
@@ -127,8 +128,8 @@ body{background:radial-gradient(ellipse at 10% 0%,#5b85dc20,transparent 50%),var
     <div class="panel">
       <div class="tabs" role="tablist" aria-label="Tools">
         <button role="tab" id="t-plan" aria-selected="true" aria-controls="p-plan" type="button">Target planner</button>
-        <button role="tab" id="t-sim" aria-selected="false" aria-controls="p-sim" type="button">Simulator</button>
-        <button role="tab" id="t-road" aria-selected="false" aria-controls="p-road" type="button">All levels</button>
+        <button role="tab" id="t-sim" aria-selected="false" tabindex="-1" aria-controls="p-sim" type="button">Simulator</button>
+        <button role="tab" id="t-road" aria-selected="false" tabindex="-1" aria-controls="p-road" type="button">All levels</button>
       </div>
 
       <section class="sec" id="p-plan" role="tabpanel" aria-labelledby="t-plan">
@@ -154,7 +155,7 @@ body{background:radial-gradient(ellipse at 10% 0%,#5b85dc20,transparent 50%),var
           <div class="stat"><span>Projected total</span><b id="proj">0</b></div>
           <div class="stat"><span>Projected level</span><b id="projL">-</b></div>
         </div>
-        <div class="simfoot"><span>Count accepted answers separately from comments.</span><button id="reset" type="button">Clear simulation</button></div>
+        <div class="simfoot"><span>For a new accepted answer, count one comment and one award. For a comment already in your total, count the award only.</span><button id="reset" type="button">Clear simulation</button></div>
       </section>
 
       <section class="sec" id="p-road" role="tabpanel" aria-labelledby="t-road" hidden>
@@ -174,7 +175,23 @@ const LV=[['Green Ribbon',100,'#6f9a55'],['Red Ribbon',250,'#c0392b'],['Blue Rib
 const RULES=[['New questions',10],['Ideas submitted',10],['Comments posted',10],['Likes received',20],['Idea upvotes received',20],['Polls completed',20],['Accepted answer awards',50]];
 const $=id=>document.getElementById(id);
 const fmt=n=>n.toLocaleString('en-US');
-const num=v=>Math.min(999999999,Math.max(0,Math.floor(Number(v)||0)));
+const MAX_INPUT=999999999;
+const num=v=>Math.min(MAX_INPUT,Math.max(0,Math.floor(Number(v)||0)));
+const highest=LV[LV.length-1];
+function progressToward(points, threshold){
+  const credited=Math.min(points,threshold);
+  const percent=credited*100/threshold;
+  const hundredths=Math.floor(credited*10000/threshold);
+  const label=credited>0&&hundredths===0?'<0.01%':hundredths/100+'%';
+  return {credited,percent,label};
+}
+function renderRing(arcId, percentId, pointsId, progress, threshold){
+  const arc=$(arcId);
+  arc.setAttribute('visibility',progress.credited===0?'hidden':'visible');
+  arc.style.strokeDashoffset=100-progress.percent;
+  $(percentId).textContent=progress.label;
+  $(pointsId).textContent=fmt(progress.credited)+' / '+fmt(threshold);
+}
 const rank=p=>{let r=null;for(const l of LV)if(p>=l[1])r=l;return r};
 const nextOf=p=>LV.find(l=>l[1]>p)||null;
 const store={get(k){try{return localStorage.getItem('cccTracker.'+k)}catch(e){return null}},set(k,v){try{localStorage.setItem('cccTracker.'+k,v);return true}catch(e){return false}}};
@@ -188,8 +205,9 @@ RULES.forEach((r,i)=>{
   const d=document.createElement('div');d.className='field';
   const lb=document.createElement('label');lb.htmlFor='a'+i;lb.textContent=r[0];
   const sm=document.createElement('small');sm.textContent='+'+r[1]+' points each';lb.append(sm);
-  const inp=document.createElement('input');inp.type='number';inp.id='a'+i;inp.min='0';inp.step='1';inp.value='0';inp.inputMode='numeric';
+  const inp=document.createElement('input');inp.type='number';inp.id='a'+i;inp.min='0';inp.max=MAX_INPUT;inp.step='1';inp.value='0';inp.inputMode='numeric';
   inp.addEventListener('input',simulate);
+  inp.addEventListener('change',()=>{inp.value=num(inp.value);simulate()});
   d.append(lb,inp);$('fields').append(d);
 });
 
@@ -197,9 +215,12 @@ const pts=()=>num($('points').value);
 function setStatus(t,ok){const s=$('saved');s.textContent=t;s.classList.toggle('ok',!!ok)}
 
 function plan(){
-  const target=num($('target').value); const g=Math.max(0,target-pts());
-  const tp=Math.min(100,pts()/target*100);
-  $('targetPct').textContent=(tp===100?'100':Math.floor(tp*100)/100)+'%'; $('targetBar').style.width=tp+'%'; $('targetPoints').textContent=fmt(pts())+' / '+fmt(target)+' points';
+  const target=Number($('target').value);
+  const progress=progressToward(pts(),target);
+  const g=target-progress.credited;
+  $('targetPct').textContent=progress.label;
+  $('targetBar').style.width=progress.percent+'%';
+  $('targetPoints').textContent=fmt(progress.credited)+' / '+fmt(target)+' points';
   $('tgap').textContent=fmt(g);
   $('c1').textContent=fmt(Math.ceil(g/10));
   $('c2').textContent=fmt(Math.ceil(g/20));
@@ -215,24 +236,20 @@ function simulate(){
 }
 function render(){
   const p=pts(),c=rank(p),n=nextOf(p);
-  const base=c?c[1]:0;
-  const pc=n?Math.min(100,(p-base)/(n[1]-base)*100):100;
+  const target=n||highest;
+  const overall=progressToward(p,highest[1]);
+  const done=LV.filter(l=>p>=l[1]).length;
   $('cur').textContent=c?c[0]:'Not yet ranked';
   $('sw').style.background=c?c[2]:'var(--line)';
-  $('next').textContent=n?n[0]:'Top level reached';
+  $('nextRingLabel').textContent=n?'Next level: '+n[0]:'Top level reached';
+  $('next').textContent=n?n[0]:'';
+  $('nextHint').hidden=!n;
   $('rem').textContent=fmt(n?n[1]-p:0);
-  const percent=v=>v===100?'100%':v===0?'0%':v<0.01?'<0.01%':Math.floor(v*100)/100+'%';
-  $('pct').textContent=percent(pc);
-  $('phasePoints').textContent=n?fmt(p-base)+' / '+fmt(n[1]-base):'Completed';
-  const op=Math.min(100,p/300000*100);
-  $('overallPct').textContent=percent(op);
-  $('overallPoints').textContent=fmt(p)+' / 300,000';
-  $('overallArc').style.strokeDashoffset=(326.7*(1-op/100)).toFixed(2);
+  renderRing('arc','pct','nextPoints',progressToward(p,target[1]),target[1]);
+  renderRing('overallArc','overallPct','overallPoints',overall,highest[1]);
   $('heroPoints').textContent=fmt(p);
-  $('levelCount').textContent=LV.filter(l=>p>=l[1]).length+' / 16';
-  $('arc').style.strokeDashoffset=(326.7*(1-pc/100)).toFixed(1);
-  const done=LV.filter(l=>p>=l[1]).length;
-  $('journey').textContent=done+' of 16 levels reached';
+  $('levelCount').textContent=done+' / '+LV.length;
+  $('journey').textContent=done+' of '+LV.length+' levels reached';
   const ol=$('road');ol.replaceChildren();
   LV.forEach((l,i)=>{
     const li=document.createElement('li');
@@ -244,11 +261,18 @@ function render(){
     m.textContent=fmt(l[1])+' points, '+fmt(step)+' more than the previous level'+(p<l[1]?'. You need '+fmt(l[1]-p)+'.':'.');
     const pill=document.createElement('span');pill.className='pill';
     pill.textContent=l===c?'Current':p>=l[1]?'Reached':l===n?'Next':'Locked';
-    const meter=document.createElement('div');meter.className='roadmeter';const fill=document.createElement('i');fill.style.width=Math.min(100,p/l[1]*100)+'%';fill.style.background=l[2];meter.append(fill);const label=document.createElement('span');label.textContent=(Math.floor(Math.min(100,p/l[1]*100)*100)/100)+'%';meter.append(label);li.append(sw,nm,pill,m,meter);ol.append(li);
+    const progress=progressToward(p,l[1]);
+    const meter=document.createElement('div');meter.className='roadmeter';
+    const track=document.createElement('div');track.className='roadtrack';
+    const fill=document.createElement('i');fill.style.width=progress.percent+'%';fill.style.background=l[2];
+    track.append(fill);
+    const label=document.createElement('span');label.textContent=progress.label;
+    meter.append(track,label);
+    li.append(sw,nm,pill,m,meter);ol.append(li);
   });
   plan();simulate();
 }
-function syncTarget(){const n=nextOf(pts());$('target').value=n?n[1]:300000}
+function syncTarget(){$('target').value=(nextOf(pts())||highest)[1]}
 
 $('points').addEventListener('input',()=>{
   const p=pts();syncTarget();
@@ -278,12 +302,28 @@ $('copy').addEventListener('click',async()=>{
 // Tabs
 const tabs=['plan','sim','road'];
 tabs.forEach(k=>$('t-'+k).addEventListener('click',()=>{
-  tabs.forEach(j=>{$('t-'+j).setAttribute('aria-selected',j===k);$('p-'+j).hidden=j!==k});
+  tabs.forEach(j=>{
+    const tab=$('t-'+j);
+    tab.setAttribute('aria-selected',j===k);
+    tab.tabIndex=j===k?0:-1;
+    $('p-'+j).hidden=j!==k;
+  });
 }));
 document.querySelector('.tabs').addEventListener('keydown',e=>{
-  if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;
-  const cur=tabs.findIndex(k=>$('t-'+k).getAttribute('aria-selected')==='true');
-  const nx=(cur+(e.key==='ArrowRight'?1:2))%3;$('t-'+tabs[nx]).focus();$('t-'+tabs[nx]).click();
+  const cur=tabs.indexOf(e.target.id.slice(2));
+  if(cur<0)return;
+  const last=tabs.length-1;
+  const next={
+    ArrowRight:(cur+1)%tabs.length,
+    ArrowLeft:(cur+last)%tabs.length,
+    Home:0,
+    End:last
+  }[e.key];
+  if(!Number.isInteger(next))return;
+  e.preventDefault();
+  const tab=$('t-'+tabs[next]);
+  tab.click();
+  tab.focus();
 });
 
 if(saved!==null){$('points').value=num(saved);setStatus('Saved: '+fmt(num(saved))+' points',true)}
